@@ -1,4 +1,4 @@
-**This wonderful collaboration is possible due to combined efforts of** [Dr. Jim Cleaves](http://www.elsi.jp/en/members/researchers/jcleaves) 🧑‍🔬 **and the group, under the** [BMSIS YSP program'2020](https://www.bmsis.org/) 🎆 
+**This wonderful collaboration is possible due to combined efforts of** [Dr. Jim Cleaves](http://www.elsi.jp/en/members/researchers/jcleaves) 🧑‍🔬 **and the group, under the** [BMSIS YSP program'2020](https://www.bmsis.org/) 
 
 ***
 
