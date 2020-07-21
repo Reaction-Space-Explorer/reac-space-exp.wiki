@@ -11,6 +11,8 @@
 
 * [RDKit](https://www.rdkit.org/) : Open-Source Cheminformatics Software.
 
+* [Google Colab](https://colab.research.google.com/) : Collaborative Coding.
+
 * [OpenBabel](http://openbabel.org/wiki/Main_Page) : The Open Source Chemistry Toolbox.
 
 * [ChemSketch](https://www.acdlabs.com/resources/freeware/chemsketch/) : Chemical Drawing Package.
